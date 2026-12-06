@@ -1,0 +1,23 @@
+{
+  "title": "Minnesvalvet",
+  "description": "Håll det i huvudet: rutor som blinkar, sifferkoder, bilder som ändras och räknekedjor. Arbetsminne och minnesknep för åk 3–6, från lätt till kluring.",
+  "lead": "Hur mycket får plats i huvudet på en gång? Mer än du tror – om du kan knepen.",
+  "facts": "Åk 3–6, svenska och matematik. En station tar ungefär fem minuter.",
+  "note": "Varje station börjar på nivå 1 (åk 3–4) och klättrar till nivå 2 (åk 5–6) och <b>Kluring</b>. Ledtrådarna är minnesknep i tre steg – klarar du dig utan får du en extra stjärna. Du startar själv och svarar i din egen takt.",
+  "version": "1",
+  "updated": "2026-12-06",
+  "bg": "#f8f1f6",
+  "ink": "#2a1830",
+  "brand": "#7a3a78",
+  "accent": "#c2541d",
+  "curriculum": [
+    "SV.4-6.4.1",
+    "MA.4-6.1.7"
+  ],
+  "adult": [
+    "<b>Lgr22, svenska åk 4–6:</b> ”Språkliga strategier för att minnas och lära, till exempel grafiska modeller och stödord.” (SV.4-6.4.1) <b>Matematik åk 4–6:</b> ”Metoder för beräkningar med naturliga tal […] vid överslagsräkning, huvudräkning och skriftlig beräkning.” (MA.4-6.1.7)",
+    "<b>Vad appen tränar:</b> att hålla något i huvudet och göra något med det – och framför allt knepen som gör det lättare: sätta ord på det man ser, klumpa ihop, se en ordning som en figur, bära med sig bara det som behövs. Nivå 1 (åk 3–4): tre–fyra rutor, fyra–fem siffror, sex saker i bilden, kedjor i tre steg med plus och minus. Nivå 2 (åk 5–6): fem–sex rutor, sex–sju siffror, nio saker där två byter plats, kedjor i fyra steg med gånger. Kluringarna vänder på det som ska minnas: baklänges, i storleksordning, tre ändringar på en gång, kedjor i fem steg.",
+    "<b>Vad den inte lovar:</b> ett ”bättre minne”. Forskningen ger inte stöd för att minnesträning i sig förs över till skolarbetet (Melby-Lervåg &amp; Hulme, 2013, <i>Developmental Psychology</i> 49). Det som går att ta med sig är knepen – därför är varje ledtråd och varje förklaring ett knep, inte ett svar.",
+    "<b>Hur den fungerar:</b> barnet startar själv varje visning och svarar i sin egen takt; ingenting går på tid. Att titta en gång till kostar en stjärna men är alltid tillåtet, och efter en miss visas uppgiften igen utan kostnad. Två rätt i rad på första försöket ger nästa nivå; två missar visar svaret med förklaring, och uppgiften kommer tillbaka senare i omgången. Ljuden är bara stöd – allt fungerar med ljudet avstängt, och rätt och fel visas med ✓ och ✗, inte bara med färg."
+  ]
+}

@@ -1,0 +1,11 @@
+.slot { display:inline-flex; border-radius:14px; padding:2px; }
+.slot.solved,.num.solved { outline:3px solid var(--right); background:#d6f1e6; }
+.choices.pics.five { grid-template-columns:repeat(5,minmax(0,1fr)); }
+.machine { border-collapse:separate; border-spacing:.4em .3em; }
+.machine th { font-size:.85em; font-weight:700; opacity:.7; }
+.machine td.arrow { white-space:nowrap; }
+.machine .num { display:table-cell; font-size:1.3em; }
+.machine tr.asked .num { box-shadow:0 0 0 2px var(--brand); }
+.pair { display:inline-flex; align-items:center; gap:.3em; }
+.seq .arrow { font-size:.9em; font-weight:700; }
+@media (max-width:520px) { .choices.pics.five { grid-template-columns:repeat(3,minmax(0,1fr)); } }

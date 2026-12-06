@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Formlabbet</title>
+  <meta name="description" content="Vrid figurer i tanken, bygg spegelbilder, räkna kuberna i ett bygge och vik en kub. Rumsuppfattning för åk 3–6, från lätt till kluring.">
+  <meta name="theme-color" content="#1f6f4a">
+  <!-- The revision: raise both with every change that goes live; the start screen shows them (core.js) -->
+  <meta name="skolappar:version" content="1">
+  <meta name="skolappar:updated" content="2026-12-06">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <!-- Top left is Kotten's (Skolappar's home button): the bar starts to the right of it (style.css, .bar) -->
+    <header class="bar">
+      <button class="back" id="back" type="button" hidden aria-label="Tillbaka till stationerna">‹ Stationer</button>
+      <span class="score" id="score" aria-live="polite">⭐ 0</span>
+      <button class="icon" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <!-- Start: the stations (app.js fills them in) and, closed, the part for the adult -->
+    <section class="screen" id="home">
+      <h1>Formlabbet</h1>
+      <p class="lead">Vrid, spegla, bygg och vik – i tanken. Kan du se hur en figur ser ut från ett annat håll?</p>
+      <div class="stations" id="stations"></div>
+      <p class="note">Varje station börjar på nivå 1 (åk 3–4) och klättrar till nivå 2 (åk 5–6) och <b>Kluring</b>. Ledtrådar finns i tre steg – klarar du dig utan får du en extra stjärna. Inga klockor.</p>
+      <p class="facts">Åk 3–6, matematik. En station tar ungefär fem minuter.</p>
+      <details class="adult">
+        <summary>För dig som är vuxen</summary>
+        <p><b>Lgr22, matematik åk 4–6:</b> ”Symmetri i planet och hur symmetri kan konstrueras.” (MA.4-6.3.5), ”Grundläggande geometriska två- och tredimensionella objekt samt deras egenskaper och inbördes relationer. Konstruktion av geometriska objekt, såväl med som utan digitala verktyg.” (MA.4-6.3.1) och ”Strategier för att lösa matematiska problem i elevnära situationer.” (MA.4-6.6.1)</p>
+        <p><b>Vad appen tränar:</b> rumsuppfattning – att vrida, spegla och vika figurer i tanken. Nivå 1 (åk 3–4): små figurer, en spegellinje, byggen där alla kuber syns, och vilken form som går att vika till en kub. Nivå 2 (åk 5–6): större figurer där de felaktiga svaren är spegelvända, två färger, byggen med dolda kuber, och vilken sida som hamnar mittemot en annan. Kluringarna har figurer i två färger, två spegellinjer på en gång, byggen sedda från sidan, och former som nästan går att vika.</p>
+        <p><b>Hur den fungerar:</b> varje station börjar med något att prova eller ett exempel. Uppgifterna görs i appen, så ingen omgång är den andra lik. I Spegla bygger barnet svaret själv och trycker på Klar. Två rätt i rad på första försöket ger nästa nivå; två missar på samma uppgift visar lösningen med förklaring, och uppgiften kommer tillbaka senare i omgången. Appen fungerar med ljudet avstängt, och rätt och fel visas med ✓ och ✗, inte bara med färg.</p>
+        <p>Samma tänkande, tre appar: Mönsterverket (mönster och regler), <b>Formlabbet (rumsuppfattning)</b>, Minnesvalvet (arbetsminne).</p>
+        <p>Inga konton, ingen reklam, inga uppgifter om barn. Stjärnor, nivåer och ljudval sparas bara på den här enheten.</p>
+        <p>Version 1 · uppdaterad 2026-12-06</p>
+      </details>
+      <p class="version" id="version"></p>
+    </section>
+  </main>
+  <script src="core.js"></script>
+  <script src="round.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

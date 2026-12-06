@@ -1,0 +1,15 @@
+{
+  "title": "Mönsterverket",
+  "description": "Hitta regeln: figurer i rad, talföljder, talmaskiner och udda ut. Logik och mönster för åk 3–6, från lätt till kluring.",
+  "lead": "Allt här följer en regel. Hitta den – i figurer, i tal och i maskiner som gör något med talen.",
+  "facts": "Åk 3–6, matematik. En station tar ungefär fem minuter.",
+  "version": "1",
+  "updated": "2026-12-06",
+  "bg": "#eef4fb", "ink": "#17233a", "brand": "#1d5a96", "accent": "#c2541d",
+  "curriculum": ["MA.4-6.2.4", "MA.4-6.6.1"],
+  "adult": [
+    "<b>Lgr22, matematik åk 4–6:</b> ”Mönster i talföljder och geometriska mönster samt hur de konstrueras, beskrivs och uttrycks.” (MA.4-6.2.4) och ”Strategier för att lösa matematiska problem i elevnära situationer.” (MA.4-6.6.1)",
+    "<b>Vad appen tränar:</b> att upptäcka en regel, beskriva den och använda den. Nivå 1 (åk 3–4) har en regel i taget: mönster som upprepas, lika stora hopp, maskiner som lägger till eller gångrar. Nivå 2 (åk 5–6) har två regler samtidigt, hopp som växer och maskiner i två steg. Kluringarna har tre regler på en gång, flätade talföljder och maskiner som körs baklänges.",
+    "<b>Hur den fungerar:</b> varje station börjar med ett exempel. Uppgifterna görs i appen, så ingen omgång är den andra lik. Två rätt i rad på första försöket ger nästa nivå; två missar på samma uppgift visar lösningen med förklaring, och uppgiften kommer tillbaka senare i omgången. Ledtrådarna kommer i tre steg och ger aldrig svaret. Allt står i text – appen fungerar med ljudet avstängt, och rätt och fel visas med ✓ och ✗, inte bara med färg."
+  ]
+}

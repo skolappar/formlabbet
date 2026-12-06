@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- Makes an app's card picture for the catalogue: a moment from inside the game, 4:3, no text.
+     Not part of any app. Open /_shared/card.html?app=<folder> at 1200×900 and take the picture
+     (card.sh does it with headless Chrome). -->
+<meta charset="utf-8">
+<style>html,body{margin:0;height:100%;overflow:hidden}iframe{width:1200px;height:900px;border:0;display:block}</style>
+<iframe id="f"></iframe>
+<script>
+const app = new URLSearchParams(location.search).get('app');
+// how to reach a good moment in each app: [station, tasks to answer right first, what to do in the task shown]
+const RECIPE = {
+  monsterverket: ['sen', 2, () => {}],
+  formlabbet: ['spegla', 4, async (w) => { await w.__task.auto(true); }],
+  minnesvalvet: ['blink', 2, async (w, d) => { await w.__task.auto(true); for (const b of d.querySelectorAll('.pad.right')) b.classList.remove('right'); }],
+};
+const f = document.getElementById('f'); f.src = `/${app}/`;
+f.onload = async () => {
+  const w = f.contentWindow; const d = w.document; const [sid, n, last] = RECIPE[app];
+  d.querySelector(`[data-go="${sid}"]`).click(); d.getElementById(sid + '-go').click();
+  for (let i = 0; i < n; i++) { await w.__task.auto(true); d.getElementById(sid + '-next').click(); }
+  await last(w, d);
+  const css = d.createElement('style');
+  css.textContent = `body > :not(#app), .bar, h2, .ladder, .hints, .feedback, .actions, .question, .note, .tag, .row, .answer { display:none !important; }
+    html, body { height:100%; } body { overflow:hidden; }
+    .app { max-width:none; height:100vh; padding:0; display:grid; place-items:center; }
+    .screen { display:block; } .play { display:block; } .stage { box-shadow:none; background:transparent; }
+    .choices button.right::after, .thing.right::after { content:none; }`;
+  d.head.append(css);
+  const host = d.getElementById(sid + '-task'); host.style.display = 'inline-flex'; host.style.flexDirection = 'column'; host.style.gap = '14px'; host.style.alignItems = 'center';
+  const r = host.getBoundingClientRect(); host.style.zoom = Math.min(1060 / r.width, 780 / r.height).toFixed(3);
+  document.title = 'ready';
+};
+</script>

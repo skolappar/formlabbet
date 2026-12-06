@@ -1,0 +1,24 @@
+.stage.one .gridfig { width:min(30vmin,210px); }
+.stage.one .gridfig.wide { width:min(60vmin,380px); }
+.choices.pics .gridfig { width:clamp(64px,15vmin,124px); }
+.iso { width:min(48vmin,300px); height:auto; max-height:31vh; display:block; }
+.planbox { margin:0 0 0 1em; display:flex; flex-direction:column; align-items:center; gap:.3em; max-width:9.5em; text-align:center; font-size:.85em; font-weight:600; color:#4b5568; }
+.plan { border-collapse:separate; border-spacing:3px; font-size:1.15em; color:var(--ink); }
+.plan td { width:2em; height:2em; text-align:center; font-weight:700; background:#f8dc9a; border-radius:6px; }
+.plan td.none { background:#eef1f6; color:#9aa3b5; }
+.feedback .gridfig.net { width:6em; display:block; margin-top:.3em; }
+.board { --cell:clamp(40px,7.4vmin,58px); position:relative; display:grid; grid-template-columns:repeat(var(--cols),var(--cell)); grid-auto-rows:var(--cell); gap:4px; }
+.cell { min-height:0; padding:0; border-radius:8px; background:#fff; border:2px solid var(--line); font-size:1.1em; font-weight:700; }
+.cell.on { border-color:#1d2433; }
+.cell.given { opacity:1; cursor:default; background:#f3f5f9; }
+.cell.given.on { box-shadow:inset 0 0 0 2px #fff6; }
+.cell:disabled { opacity:1; }
+.board.v::after,.board.both::after { content:''; position:absolute; left:calc(50% - 2px); top:-8px; bottom:-8px; border-left:4px dashed #d55e00; pointer-events:none; }
+.board.h::before,.board.both::before { content:''; position:absolute; top:calc(50% - 2px); left:-8px; right:-8px; border-top:4px dashed #d55e00; pointer-events:none; }
+.board.locked .cell { cursor:default; }
+.netboard { --cell:clamp(48px,9vmin,68px); gap:3px; }
+.netboard .hole { visibility:hidden; }
+.cell.face { background:#f8dc9a; border-color:#1d2433; font-size:.8em; }
+.cell.face.star { background:#fff; font-size:1.5em; color:var(--brand); }
+.cell.face.right { background:#d6f1e6; box-shadow:0 0 0 3px var(--right); color:var(--right); }
+.cell.face.wrong { background:#f8dfd4; box-shadow:0 0 0 3px var(--wrong); color:var(--wrong); }
